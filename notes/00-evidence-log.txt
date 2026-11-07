@@ -1,0 +1,7 @@
+Case: Emotet + TrickBot - 14 June 2018
+Source: malware-traffic-analysis.net - 2018-06-14 - Emotet infection with Trickbot (gtag: del8)
+Zip SHA256: [STRIPPED 68 bytes] SHA256: e26afac084ba71f3e18363276974d204511151da5a768077bd3335831b89547e
+Pcap file type: pcap capture file, microsecond ts (little-endian) - version 2.4 (Ethernet, capture length 65535)
+Password scheme: infected_YYYYMMDD -> infected_20180614
+Analyst: Baboucarr - 4 months Wireshark experience, practical learning
+Safety: Did NOT run any extracted malware. Analysis only, pcap only.

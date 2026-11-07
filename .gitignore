@@ -1,0 +1,8 @@
+evidence/
+working/
+exports/
+*.pcap
+*.zip
+*.exe
+*.doc
+*.docx
