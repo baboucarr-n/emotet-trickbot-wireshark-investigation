@@ -2,7 +2,7 @@
 
 I have been using Wireshark for about 5 months, so I am still learning. I am a practical person, and theory alone was not enough for me. I kept wondering how a real incident actually looks at packet level.
 
-Since I am not working yet, I decided to simulate that experience myself. I found a real case, studied it, and applied what I have been learning in Wireshark step by step.
+I wanted to understand what a real incident looks like at packet level, so I found an existing infection capture and investigated it using Wireshark.
 
 This is not an expert report. It is how I actually did the investigation, mistakes and all.
 
