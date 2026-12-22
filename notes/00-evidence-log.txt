@@ -4,6 +4,5 @@ Zip:            2018-06-14-Emotet-infection-with-Trickbot.pcap.zip
 Zip SHA256:     13d6bbb20419b9165453664c1f5476d6c6d909338f38c121c03ef6cad68feca1
 Pcap SHA256:    e26afac084ba71f3e18363276974d204511151da5a768077bd3335831b89547e
 Pcap format:    pcap, microsecond ts, little-endian, Ethernet
-Password scheme: infected_YYYYMMDD -> infected_20180614
 Analyst:        Baboucarr — ~4 months Wireshark, practical learning approach
 Safety:         Pcap only. No malware extracted, executed, or detonated.
